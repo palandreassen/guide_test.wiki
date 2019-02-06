@@ -1,4 +1,4 @@
-
+<img src="https://github.com/palandreassen/guide_test/blob/master/logo.bmp"/>
 We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
 ```
 {

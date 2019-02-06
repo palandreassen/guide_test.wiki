@@ -22,3 +22,5 @@ If we want to join multiple datasets together through entities with identical va
 ```
 
 With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from store-orders”``. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
+
+You can read about more types of sources and how to use them in the <a href=”https://docs.sesam.io/configuration.html#sources” target=”_blank”>source documentation</a>.

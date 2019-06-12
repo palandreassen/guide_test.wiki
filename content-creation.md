@@ -51,7 +51,7 @@ The domain name is the internet address (DNS name) where your GDPR data access p
 ## 2.3 Excel-sheet alternative for data types and purposes
 ### 2.3.1 Filling out the Excel template
 
-7. Click on [Learn more](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file. 
+1. Click on [Learn more](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file. 
 
 ![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
 

@@ -57,14 +57,14 @@ Navigate to the Purposes tab and create populate it with your purposes for havin
 ![purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/purpose%20creation.png?raw=true)
 
 When a data access request has been processed the purpose is displayed to the data subject like in the following image:
-![purpose as displayed to the data subject](https://github.com/sesam-community/wiki/blob/master/purpose%20displayed.png?raw=true)
+![purpose as displayed to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/purpose%20displayed.png?raw=true)
 
 ### 2.2.2 Data types
 Next, go to Data Types and fill in the data you have in your systems. Make sure to fill in all fields marked with a star (*). In the "Purposes" field you select the purposes you have created that apply to the data in question. The email-address(es) supplied in "Contact" will receive an email when somebody makes a request for this data.
-![data type creation webform](https://github.com/sesam-community/wiki/blob/master/data%20type%20creation.png?raw=true)
+![data type creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/data%20type%20creation.png?raw=true)
 
 The data related to the data subject can then be displayed like this when a data access request is served:
-![data type as shown to the data subject](https://github.com/sesam-community/wiki/blob/master/data%20type%20displayed.png?raw=true)
+![data type as shown to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/data%20type%20displayed.png?raw=true)
 
 ### 2.2.3 Excel-sheet alternative for data types and purposes
 

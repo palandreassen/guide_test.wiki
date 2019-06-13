@@ -155,17 +155,17 @@ When the data subject logs back in he or she can now **view their data** and **e
 If we have an automatic version of the GDPR platform we can set it up so that it handles data access requests automatically. The data will be delivered to the data subject without human intervention. We can do this because we use the Sesam integration platform with our GDPR platform. Using the Sesam integration platform means we make a copy of all the data we want to make available for the GDPR platform into its Sesam datahub. Once the data is available in the datahub, the system can serve data access requests on it's own.
 
 To set up this automation we need to take care of a few things:
-- Import data from our data systems to the datahub of the GDPR platform
-- Refer to the input pipes of our GDPR platform in our "GDPR setup data automated" excel sheet
-- Update a pre-built pipe
+- **Import data** from our data systems to the datahub of the GDPR platform
+- **Refer to the datasets** in the datahub in our data type definitions
+- **Update** a pre-built pipe
 
 ## 4.1 Import data
 
 We have to copy all the data from our source systems that contain data that could be served to our data subjects. We can import this data from different types of sources like databases, APIs, CSV- or XML-files. We do this by creating "input pipes" that copy all the data from a source. The pipes connect to external sources through "systems" in Sesam, which serve connection strings, connection pooling, authentication etc. Take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide to learn how to configure pipes and systems to connect to external data sources.
 
-For testing purposes We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation with some dummy data before connecting to our real data sources.
+For testing purposes we have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation with dummy data before connecting to our real data sources.
 
-Create four new pipes and paste the configurations provided in the links below. We change the values of the first entity of the embedded data in these configs to match our own email address so that we can test the platform as a data subject ourselves.
+Create four new pipes and paste the configurations provided in the links below. We can change the values of the first entity of the embedded data in these configs to match our own email address. That way we can test the platform as a data subject ourselves.
 
 - [salesforce-contact.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json?raw=true)
 - [salesforce-eventrelation.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-eventrelation.json?raw=true)

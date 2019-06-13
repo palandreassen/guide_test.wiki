@@ -53,6 +53,7 @@ You need to identify what are your systems, which types of personal data are in 
 Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template.
 ![pic of purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20creation.png)
 
+
 Next, go to Data Types and fill in the data you have in your systems. The email-address supplied in "Contact" will receive a mail when somebody makes a request for this data.
 
 ## 2.3 Excel-sheet alternative for data types and purposes

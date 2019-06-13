@@ -173,7 +173,7 @@ Create four new pipes and paste the configurations provided in the links below. 
 - [salesforce-task.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json?raw=true)
 
 
-## 4.2 Purposes and data types
+## 4.2 Linking data to data subjects
 In our data type definitions we now also have to specify from which dataset the data is pulled. To do this we need to create and populate two extra fields in our data type definitions: "TypeID" and "Identifiers" . We can do this as we create the data types or we can edit them at a later time.
 
 The "**TypeID**" field needs to have a value matching the **rdf:type** of the data, while the "**Identifiers**" field needs to contain the namespace and identifier of the attribute of the data we refer to in the data type definitions. See the image below for reference:

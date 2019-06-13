@@ -51,7 +51,7 @@ The domain name is the internet address (DNS name) where your GDPR data access p
 You need to identify what are your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data. 
 
 ### 2.2.1 Purposes
-Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template. Make sure to fill in at least all fields marked with *****.
+Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template. Make sure to fill in at least all fields marked with a star (*).
 ![purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20creation.png?raw=true)
 
 When the data subject's data access request the purpose is displayed like in the following image:

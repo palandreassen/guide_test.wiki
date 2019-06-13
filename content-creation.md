@@ -73,8 +73,7 @@ Alternatively you can choose to upload the purposes and data types from an Excel
 
 ![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
 
-2. Fill in the **GDPR setup data** Excel-sheet. There are examples in it for you to follow. 
-Remember to fill in the contact information for the person responsible for the data in each system.
+2. Fill in the **GDPR setup data** Excel template. There are examples in it for you to follow. Please note that there are three sheets in the file. Remember to fill in the contact information for the person responsible for the data in each system.
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
 
 #### Uploading Excel-file to portal

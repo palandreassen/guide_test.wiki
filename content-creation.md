@@ -58,7 +58,7 @@ When a data access request has been processed the purpose is displayed to the da
 ![purpose as displayed to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20displayed.png?raw=true)
 
 ### 2.2.2 Data types
-Next, go to Data Types and fill in the data you have in your systems. Make sure to fill in all fields marked with a star (*). The email-address(es) supplied in "Contact" will receive an email when somebody makes a request for this data.
+Next, go to Data Types and fill in the data you have in your systems. Make sure to fill in all fields marked with a star (*). In the "Purposes" field you select the purposes you have created that apply to the data in question. The email-address(es) supplied in "Contact" will receive an email when somebody makes a request for this data.
 ![data type creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20creation.png?raw=true)
 
 The data related to the data subject can then be displayed like this when a data access request is submitted:

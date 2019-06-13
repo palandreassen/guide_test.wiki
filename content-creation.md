@@ -4,8 +4,10 @@
 #### [1 Introduction](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#1-introduction-1)
 #### [2 Portal Setup](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#2-portal-setup-1)
 - [2.1 Setting up](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#21-setting-up)
-- [2.2 Filling out the Excel template](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#22-filling-out-the-excel-template)
-- [2.3 Uploading file to portal](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#23-uploading-file-to-portal)
+- [2.2 Establishing what we have and why](https://github.com/palandreassen/guide_test/wiki/content-creation#22-establishing-what-we-have-and-why)
+- [2.2.1 Purposes](https://github.com/palandreassen/guide_test/wiki/content-creation#221-purposes)
+- [2.2.2 Data types](https://github.com/palandreassen/guide_test/wiki/content-creation#222-data-types)
+- [2.2.3 Excel sheet alternative for data types and purposes](https://github.com/palandreassen/guide_test/wiki/content-creation#223-excel-sheet-alternative-for-data-types-and-purposes)
 - [2.4 Customize your portal](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#24-customize-your-portal)
 #### [3 Data access request](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#3-data-access-request-1)
 - [3.1 Request data](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#31-request-data)
@@ -80,7 +82,7 @@ Alternatively you can choose to upload the purposes and data types from an Excel
 
 1. Navigate to **GDPR** in the left column and then to **Setup**. 
 
-2. **Upload** the GDPR setup data Excel file in the **Upload data type template** section after you have filled-in the necessary information. 
+2. **Upload** the GDPR setup data Excel file in the **Upload data type template** section after you have filled in the necessary information. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-upload.PNG" width="650" height="370">
 
 ## 2.4 Customize your portal

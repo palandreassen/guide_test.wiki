@@ -61,22 +61,23 @@ When a data access request has been processed the purpose is displayed to the da
 Next, go to Data Types and fill in the data you have in your systems. Make sure to fill in all fields marked with a star (*). In the "Purposes" field you select the purposes you have created that apply to the data in question. The email-address(es) supplied in "Contact" will receive an email when somebody makes a request for this data.
 ![data type creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20creation.png?raw=true)
 
-The data related to the data subject can then be displayed like this when a data access request is submitted:
+The data related to the data subject can then be displayed like this when a data access request is served:
 ![data type as shown to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20displayed.png?raw=true)
 
-## 2.3 Excel-sheet alternative for data types and purposes
-### 2.3.1 Filling out the Excel template
-Alternatively you can choose to upload the purposes and data types from an Excel-sheet. The sheet will have to contain the same info as you would input through the portal user interface.
+### 2.2.3 Excel-sheet alternative for data types and purposes
 
-1. Click [here](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file. 
+Alternatively you can choose to upload the purposes and data types from an Excel-sheet. The sheet will have to contain the same info as you would input through the Sesam portal user interface.
+
+#### Filling out the Excel template
+1. Go to [this URL](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file in the "GDPR Excel setup template file" link. 
 
 ![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
 
-2. Fill in the **Purposes and Datatypes** Excel-sheet. There are examples in it for you to follow. 
-Remember to fill in the contact information for the person responsible for each system.
+2. Fill in the **GDPR setup data** Excel-sheet. There are examples in it for you to follow. 
+Remember to fill in the contact information for the person responsible for the data in each system.
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
 
-### 2.3.2 Uploading file to portal
+#### Uploading Excel-file to portal
 
 1. Navigate to **GDPR** in the left column and then to **Setup**. 
 

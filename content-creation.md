@@ -174,11 +174,16 @@ Create four new pipes and paste the configurations provided in the links below. 
 
 
 ## 4.2 Purposes and data types
-In our data type definitions we now also have to specify from which dataset the data is pulled. To do this we need to create and populate two extra fields in our data type definitions: "TypeID" and "Identifiers" . We can do this as we create the data types or we can edit them at a later time. The "**TypeID**" field needs to have a value matching the **rdf:type** of the data, while the "**Identifiers**" field needs to contain the namespace and identifier of the attribute of the data we refer to in the data type definitions. See the image below for reference:
+In our data type definitions we now also have to specify from which dataset the data is pulled. To do this we need to create and populate two extra fields in our data type definitions: "TypeID" and "Identifiers" . We can do this as we create the data types or we can edit them at a later time.
+
+The "**TypeID**" field needs to have a value matching the **rdf:type** of the data, while the "**Identifiers**" field needs to contain the namespace and identifier of the attribute of the data we refer to in the data type definitions. See the image below for reference:
 
 ![lnk to data in data type definition](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/data%20type%20for%20automation.png)
 
-We also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets to the data subject that is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma (no spaces).
+These identifiers are what connects the data in the datasets to the data subject that is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma (no spaces).
+
+### Excel file data type definition alternative
+If we wish to use an Excel file instead of the portal user interface to upload data types we then have to use [this Excel template](https://docs.sesam.io/_downloads/GDPR%20setup%20data%20automated.xlsx). In this template we need to populate the same two fields as described above.
 
 ## 4.3 Update pre-built pipe
 1. Open pre-built pipe **custom-subject-data** and update this pipe with all our input datasets. Here we add four datasets **salesforce-contact**, **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:

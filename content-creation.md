@@ -4,10 +4,10 @@
 #### [1 Introduction](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#1-introduction-1)
 #### [2 Portal Setup](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#2-portal-setup-1)
 - [2.1 Setting up](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#21-setting-up)
-- [2.2 Establishing what we have and why](https://github.com/palandreassen/guide_test/wiki/content-creation#22-establishing-what-we-have-and-why)
-- [2.2.1 Purposes](https://github.com/palandreassen/guide_test/wiki/content-creation#221-purposes)
-- [2.2.2 Data types](https://github.com/palandreassen/guide_test/wiki/content-creation#222-data-types)
-- [2.2.3 Excel sheet alternative for data types and purposes](https://github.com/palandreassen/guide_test/wiki/content-creation#223-excel-sheet-alternative-for-data-types-and-purposes)
+- [2.2 Establishing what we have and why](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#22-establishing-what-we-have-and-why)
+- [2.2.1 Purposes](https://https://github.com/sesam-community/wiki/wiki/GDPR-Platform#221-purposes)
+- [2.2.2 Data types](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#222-data-types)
+- [2.2.3 Excel sheet alternative for data types and purposes](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#223-excel-sheet-alternative-for-data-types-and-purposes)
 - [2.4 Customize your portal](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#24-customize-your-portal)
 #### [3 Data access request](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#3-data-access-request-1)
 - [3.1 Request data](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#31-request-data)
@@ -54,17 +54,17 @@ You need to identify what are your systems, which types of personal data are in 
 
 ### 2.2.1 Purposes
 Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template. Make sure to fill in all fields marked with a star (*).
-![purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20creation.png?raw=true)
+![purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/purpose%20creation.png?raw=true)
 
 When a data access request has been processed the purpose is displayed to the data subject like in the following image:
-![purpose as displayed to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20displayed.png?raw=true)
+![purpose as displayed to the data subject](https://github.com/sesam-community/wiki/blob/master/purpose%20displayed.png?raw=true)
 
 ### 2.2.2 Data types
 Next, go to Data Types and fill in the data you have in your systems. Make sure to fill in all fields marked with a star (*). In the "Purposes" field you select the purposes you have created that apply to the data in question. The email-address(es) supplied in "Contact" will receive an email when somebody makes a request for this data.
-![data type creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20creation.png?raw=true)
+![data type creation webform](https://github.com/sesam-community/wiki/blob/master/data%20type%20creation.png?raw=true)
 
 The data related to the data subject can then be displayed like this when a data access request is served:
-![data type as shown to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20displayed.png?raw=true)
+![data type as shown to the data subject](https://github.com/sesam-community/wiki/blob/master/data%20type%20displayed.png?raw=true)
 
 ### 2.2.3 Excel-sheet alternative for data types and purposes
 

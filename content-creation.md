@@ -54,12 +54,14 @@ You need to identify what are your systems, which types of personal data are in 
 Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template. Make sure to fill in at least all fields marked with a star (*).
 ![purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20creation.png?raw=true)
 
-When the data subject's data access request the purpose is displayed like in the following image:
+When the data subject's data access request is processed the purpose is displayed like in the following image:
 ![purpose as displayed to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20displayed.png?raw=true)
 
 ### 2.2.2 Data types
 Next, go to Data Types and fill in the data you have in your systems. The email-address supplied in "Contact" will receive a mail when somebody makes a request for this data.
 ![data type creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20creation.png?raw=true)
+
+The data related to the data subject can then be displayed like this:
 ![data type as shown to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20displayed.png?raw=true)
 
 ## 2.3 Excel-sheet alternative for data types and purposes

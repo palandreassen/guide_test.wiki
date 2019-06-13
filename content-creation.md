@@ -47,14 +47,20 @@ With Sesams GDPR Platform you can handle your company's GDPR responsibilities. T
 
 The domain name is the internet address (DNS name) where your GDPR data access portal should be available to the users (data subjects in GDPR lingo). You can choose any name you want, as long as it's not already in use by someone else. Your GDPR data access portal will then be available on the web (e.g. https://your-selected-name.sesamdata.com).
 
-## 2.2 Data types and purposes
+## 2.2 Establishing what we have and why
 You need to identify what are your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data. 
 
-Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template.
-![pic of purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20creation.png)
+### 2.2.1 Purposes
+Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template. Make sure to fill in at least all fields marked with *****.
+![purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20creation.png?raw=true)
 
+When the data subject's data access request the purpose is displayed like in the following image:
+![purpose as displayed to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20displayed.png?raw=true)
 
+### 2.2.2 Data types
 Next, go to Data Types and fill in the data you have in your systems. The email-address supplied in "Contact" will receive a mail when somebody makes a request for this data.
+![data type creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20creation.png?raw=true)
+![data type as shown to the data subject](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20from%20salesforce%20data%20type%20displayed.png?raw=true)
 
 ## 2.3 Excel-sheet alternative for data types and purposes
 ### 2.3.1 Filling out the Excel template

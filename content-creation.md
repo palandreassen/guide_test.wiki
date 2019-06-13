@@ -15,7 +15,7 @@
 - [3.3 Data subject can view data and execute their rights](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#33-data-subject-can-view-data-and-execute-their-rights)
 #### [4 Automation of data request handling](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#4-automation-of-data-request-handling-1)
 - [4.1 Import data](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#41-import-data)
-- [4.2 Purposes and data types](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#42-purposes-and-data-types)
+- [4.2 Link data to data subject](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#42-link-data-to-data-subjects)
 - [4.3 Update pre-built pipe](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#43-update-pre-built-pipe)
 - [4.4 Working with "Related" data type levels](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#44-working-with-related-data-type-levels)
 #### [5 Deletion or change requests](https://github.com/sesam-community/wiki/wiki/GDPR-Platform#5-deletion-or-change-requests-1)
@@ -173,7 +173,7 @@ Create four new pipes and paste the configurations provided in the links below. 
 - [salesforce-task.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json?raw=true)
 
 
-## 4.2 Linking data to data subjects
+## 4.2 Link data to data subjects
 In our data type definitions we now also have to specify from which dataset the data is pulled. To do this we need to create and populate two extra fields in our data type definitions: "TypeID" and "Identifiers" . We can do this as we create the data types or we can edit them at a later time.
 
 The "**TypeID**" field needs to have a value matching the **rdf:type** of the data, while the "**Identifiers**" field needs to contain the namespace and identifier of the attribute of the data we refer to in the data type definitions. See the image below for reference:

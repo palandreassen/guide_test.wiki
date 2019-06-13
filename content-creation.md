@@ -50,12 +50,14 @@ The domain name is the internet address (DNS name) where your GDPR data access p
 ## 2.2 Data types and purposes
 You need to identify what are your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data. 
 
-Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems.
+Navigate to the Purposes tab and create populate it with your purposes for having the data in your systems. The creation webform provides explanations for what each field represents. Below is an image of the purpose creation template.
+![pic of purpose creation webform](https://github.com/sesam-community/wiki/blob/master/gdpr%20img/attendee%20for%20event%20purpose%20creation.png)
 
 Next, go to Data Types and fill in the data you have in your systems. The email-address supplied in "Contact" will receive a mail when somebody makes a request for this data.
 
 ## 2.3 Excel-sheet alternative for data types and purposes
 ### 2.3.1 Filling out the Excel template
+Alternatively you can choose to upload the purposes and data types from an Excel-sheet. The sheet will have to contain the same info as you would input through the portal user interface.
 
 1. Click [here](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file. 
 
@@ -67,9 +69,9 @@ Remember to fill in the contact information for the person responsible for each 
 
 ### 2.3.2 Uploading file to portal
 
-1. Navigate to **GDPR** in the left column. 
+1. Navigate to **GDPR** in the left column and then to **Setup**. 
 
-2. **Upload** the GDPR setup data Excel file after you have filled-in the necessary information. 
+2. **Upload** the GDPR setup data Excel file in the **Upload data type template** section after you have filled-in the necessary information. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-upload.PNG" width="650" height="370">
 
 ## 2.4 Customize your portal
